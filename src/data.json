@@ -1,0 +1,1837 @@
+[
+  {
+    "name": "Python and Dev Foundations",
+    "source": "PDF",
+    "count": 15,
+    "items": [
+      {
+        "id": "0-0",
+        "name": "Async Programming",
+        "priority": "Core"
+      },
+      {
+        "id": "0-1",
+        "name": "OOP",
+        "priority": "Core"
+      },
+      {
+        "id": "0-2",
+        "name": "Error Handling",
+        "priority": "Core"
+      },
+      {
+        "id": "0-3",
+        "name": "Clean Code",
+        "priority": "Core"
+      },
+      {
+        "id": "0-4",
+        "name": "Type Hints",
+        "priority": "Core"
+      },
+      {
+        "id": "0-5",
+        "name": "Logging",
+        "priority": "Core"
+      },
+      {
+        "id": "0-6",
+        "name": "Unit Testing with pytest",
+        "priority": "Core"
+      },
+      {
+        "id": "0-7",
+        "name": "Integration Testing",
+        "priority": "Core"
+      },
+      {
+        "id": "0-8",
+        "name": "Git and GitHub",
+        "priority": "Core"
+      },
+      {
+        "id": "0-9",
+        "name": "uv",
+        "priority": "Core"
+      },
+      {
+        "id": "0-10",
+        "name": "Ruff",
+        "priority": "Core"
+      },
+      {
+        "id": "0-11",
+        "name": "mypy",
+        "priority": "Core"
+      },
+      {
+        "id": "0-12",
+        "name": "AI Coding Assistants (Claude Code)",
+        "priority": "Core"
+      },
+      {
+        "id": "0-13",
+        "name": "Blocking Calls in Async Code",
+        "priority": "Core"
+      },
+      {
+        "id": "0-14",
+        "name": "Linux and the Terminal",
+        "priority": "Core"
+      }
+    ],
+    "id": 0,
+    "week": 1
+  },
+  {
+    "name": "LLMs",
+    "source": "PDF",
+    "count": 26,
+    "items": [
+      {
+        "id": "1-0",
+        "name": "Tokenization",
+        "priority": "Core"
+      },
+      {
+        "id": "1-1",
+        "name": "Transformer Architecture",
+        "priority": "Core"
+      },
+      {
+        "id": "1-2",
+        "name": "Self-Attention",
+        "priority": "Core"
+      },
+      {
+        "id": "1-3",
+        "name": "Context Windows",
+        "priority": "Core"
+      },
+      {
+        "id": "1-4",
+        "name": "Temperature and Top-p",
+        "priority": "Core"
+      },
+      {
+        "id": "1-5",
+        "name": "Prompt Engineering",
+        "priority": "Core"
+      },
+      {
+        "id": "1-6",
+        "name": "System Prompts",
+        "priority": "Core"
+      },
+      {
+        "id": "1-7",
+        "name": "Few-shot Prompting",
+        "priority": "Core"
+      },
+      {
+        "id": "1-8",
+        "name": "Structured Outputs",
+        "priority": "Core"
+      },
+      {
+        "id": "1-9",
+        "name": "Prompt Caching",
+        "priority": "Core"
+      },
+      {
+        "id": "1-10",
+        "name": "Cache-friendly Prompt Order",
+        "priority": "Core"
+      },
+      {
+        "id": "1-11",
+        "name": "Token Pricing",
+        "priority": "Core"
+      },
+      {
+        "id": "1-12",
+        "name": "Token Estimation",
+        "priority": "Core"
+      },
+      {
+        "id": "1-13",
+        "name": "Hallucinations",
+        "priority": "Core"
+      },
+      {
+        "id": "1-14",
+        "name": "Grounding with IDs",
+        "priority": "Core"
+      },
+      {
+        "id": "1-15",
+        "name": "Model Selection",
+        "priority": "Core"
+      },
+      {
+        "id": "1-16",
+        "name": "KV Cache",
+        "priority": "Core"
+      },
+      {
+        "id": "1-17",
+        "name": "Chain of Thought",
+        "priority": "Core"
+      },
+      {
+        "id": "1-18",
+        "name": "Reasoning Models",
+        "priority": "Core"
+      },
+      {
+        "id": "1-19",
+        "name": "Multimodal Inputs",
+        "priority": "Core"
+      },
+      {
+        "id": "1-20",
+        "name": "Open vs Closed Models",
+        "priority": "Core"
+      },
+      {
+        "id": "1-21",
+        "name": "Free LLM APIs",
+        "priority": "Core"
+      },
+      {
+        "id": "1-22",
+        "name": "Fine-tuning with LoRA",
+        "priority": "Next"
+      },
+      {
+        "id": "1-23",
+        "name": "QLoRA",
+        "priority": "Next"
+      },
+      {
+        "id": "1-24",
+        "name": "Quantization",
+        "priority": "Next"
+      },
+      {
+        "id": "1-25",
+        "name": "Distillation",
+        "priority": "Explore"
+      }
+    ],
+    "id": 1,
+    "week": 1
+  },
+  {
+    "name": "RAG",
+    "source": "PDF",
+    "count": 21,
+    "items": [
+      {
+        "id": "2-0",
+        "name": "Data Collection and Ingestion",
+        "priority": "Core"
+      },
+      {
+        "id": "2-1",
+        "name": "Document Parsing",
+        "priority": "Core"
+      },
+      {
+        "id": "2-2",
+        "name": "Chunking Strategies",
+        "priority": "Core"
+      },
+      {
+        "id": "2-3",
+        "name": "Embeddings",
+        "priority": "Core"
+      },
+      {
+        "id": "2-4",
+        "name": "Cosine Similarity",
+        "priority": "Core"
+      },
+      {
+        "id": "2-5",
+        "name": "Vector Databases",
+        "priority": "Core"
+      },
+      {
+        "id": "2-6",
+        "name": "pgvector",
+        "priority": "Core"
+      },
+      {
+        "id": "2-7",
+        "name": "Metadata Filtering",
+        "priority": "Core"
+      },
+      {
+        "id": "2-8",
+        "name": "BM25 Keyword Search",
+        "priority": "Core"
+      },
+      {
+        "id": "2-9",
+        "name": "Hybrid Search",
+        "priority": "Core"
+      },
+      {
+        "id": "2-10",
+        "name": "Reranking",
+        "priority": "Core"
+      },
+      {
+        "id": "2-11",
+        "name": "Agentic RAG",
+        "priority": "Core"
+      },
+      {
+        "id": "2-12",
+        "name": "Citations",
+        "priority": "Core"
+      },
+      {
+        "id": "2-13",
+        "name": "Recall@k",
+        "priority": "Core"
+      },
+      {
+        "id": "2-14",
+        "name": "HNSW Indexes",
+        "priority": "Next"
+      },
+      {
+        "id": "2-15",
+        "name": "Query Rewriting",
+        "priority": "Core"
+      },
+      {
+        "id": "2-16",
+        "name": "HyDE",
+        "priority": "Next"
+      },
+      {
+        "id": "2-17",
+        "name": "Contextual Retrieval",
+        "priority": "Core"
+      },
+      {
+        "id": "2-18",
+        "name": "Parent-Child Chunking",
+        "priority": "Core"
+      },
+      {
+        "id": "2-19",
+        "name": "GraphRAG",
+        "priority": "Next"
+      },
+      {
+        "id": "2-20",
+        "name": "MRR and nDCG",
+        "priority": "Core"
+      }
+    ],
+    "id": 2,
+    "week": 3
+  },
+  {
+    "name": "AI System Design",
+    "source": "PDF",
+    "count": 27,
+    "items": [
+      {
+        "id": "3-0",
+        "name": "Load Balancing",
+        "priority": "Core"
+      },
+      {
+        "id": "3-1",
+        "name": "Model Routing",
+        "priority": "Core"
+      },
+      {
+        "id": "3-2",
+        "name": "Streaming Responses",
+        "priority": "Core"
+      },
+      {
+        "id": "3-3",
+        "name": "Time to First Token",
+        "priority": "Core"
+      },
+      {
+        "id": "3-4",
+        "name": "Token Budgets",
+        "priority": "Core"
+      },
+      {
+        "id": "3-5",
+        "name": "Context Window Management",
+        "priority": "Core"
+      },
+      {
+        "id": "3-6",
+        "name": "Provider Rate Limits",
+        "priority": "Core"
+      },
+      {
+        "id": "3-7",
+        "name": "Timeouts",
+        "priority": "Core"
+      },
+      {
+        "id": "3-8",
+        "name": "Circuit Breakers",
+        "priority": "Core"
+      },
+      {
+        "id": "3-9",
+        "name": "Async Job Pipelines",
+        "priority": "Core"
+      },
+      {
+        "id": "3-10",
+        "name": "Multi-tenant Design",
+        "priority": "Core"
+      },
+      {
+        "id": "3-11",
+        "name": "RAG vs Fine-tuning",
+        "priority": "Core"
+      },
+      {
+        "id": "3-12",
+        "name": "Cost Optimization",
+        "priority": "Core"
+      },
+      {
+        "id": "3-13",
+        "name": "CDNs",
+        "priority": "Core"
+      },
+      {
+        "id": "3-14",
+        "name": "Model Fallbacks",
+        "priority": "Core"
+      },
+      {
+        "id": "3-15",
+        "name": "LLM Gateways (LiteLLM)",
+        "priority": "Core"
+      },
+      {
+        "id": "3-16",
+        "name": "Semantic Caching",
+        "priority": "Core"
+      },
+      {
+        "id": "3-17",
+        "name": "Prefix Caching",
+        "priority": "Core"
+      },
+      {
+        "id": "3-18",
+        "name": "Load Shedding",
+        "priority": "Core"
+      },
+      {
+        "id": "3-19",
+        "name": "Single-flight Locks",
+        "priority": "Core"
+      },
+      {
+        "id": "3-20",
+        "name": "Throughput vs Latency",
+        "priority": "Core"
+      },
+      {
+        "id": "3-21",
+        "name": "Inference Serving with vLLM",
+        "priority": "Next"
+      },
+      {
+        "id": "3-22",
+        "name": "Continuous Batching",
+        "priority": "Core"
+      },
+      {
+        "id": "3-23",
+        "name": "PagedAttention",
+        "priority": "Explore"
+      },
+      {
+        "id": "3-24",
+        "name": "Speculative Decoding",
+        "priority": "Explore"
+      },
+      {
+        "id": "3-25",
+        "name": "GPU vs API Cost",
+        "priority": "Core"
+      },
+      {
+        "id": "3-26",
+        "name": "Batch Inference",
+        "priority": "Core"
+      }
+    ],
+    "id": 3,
+    "week": 9
+  },
+  {
+    "name": "AI Agents",
+    "source": "PDF",
+    "count": 43,
+    "items": [
+      {
+        "id": "4-0",
+        "name": "Tool Calling",
+        "priority": "Core"
+      },
+      {
+        "id": "4-1",
+        "name": "Tool Execution Workflows",
+        "priority": "Core"
+      },
+      {
+        "id": "4-2",
+        "name": "Tool Design",
+        "priority": "Core"
+      },
+      {
+        "id": "4-3",
+        "name": "The Agent Loop",
+        "priority": "Core"
+      },
+      {
+        "id": "4-4",
+        "name": "ReAct Pattern",
+        "priority": "Core"
+      },
+      {
+        "id": "4-5",
+        "name": "Stop Conditions",
+        "priority": "Core"
+      },
+      {
+        "id": "4-6",
+        "name": "Intent Classification",
+        "priority": "Core"
+      },
+      {
+        "id": "4-7",
+        "name": "Fallback for Bad Model Output",
+        "priority": "Core"
+      },
+      {
+        "id": "4-8",
+        "name": "Web Search Tool",
+        "priority": "Core"
+      },
+      {
+        "id": "4-9",
+        "name": "External API Integration",
+        "priority": "Core"
+      },
+      {
+        "id": "4-10",
+        "name": "MCP Servers",
+        "priority": "Core"
+      },
+      {
+        "id": "4-11",
+        "name": "MCP Clients",
+        "priority": "Core"
+      },
+      {
+        "id": "4-12",
+        "name": "LangGraph",
+        "priority": "Core"
+      },
+      {
+        "id": "4-13",
+        "name": "State and Checkpoints",
+        "priority": "Core"
+      },
+      {
+        "id": "4-14",
+        "name": "Human in the Loop",
+        "priority": "Core"
+      },
+      {
+        "id": "4-15",
+        "name": "Context Engineering",
+        "priority": "Core"
+      },
+      {
+        "id": "4-16",
+        "name": "Context Compaction",
+        "priority": "Core"
+      },
+      {
+        "id": "4-17",
+        "name": "Short-term Memory",
+        "priority": "Core"
+      },
+      {
+        "id": "4-18",
+        "name": "Long-term Memory",
+        "priority": "Core"
+      },
+      {
+        "id": "4-19",
+        "name": "Memory Extraction",
+        "priority": "Core"
+      },
+      {
+        "id": "4-20",
+        "name": "Memory Updates and Conflicts",
+        "priority": "Core"
+      },
+      {
+        "id": "4-21",
+        "name": "Memory Retrieval",
+        "priority": "Core"
+      },
+      {
+        "id": "4-22",
+        "name": "Planning",
+        "priority": "Core"
+      },
+      {
+        "id": "4-23",
+        "name": "Reflection",
+        "priority": "Core"
+      },
+      {
+        "id": "4-24",
+        "name": "Research / Writer Split",
+        "priority": "Core"
+      },
+      {
+        "id": "4-25",
+        "name": "Orchestrator-Worker Pattern",
+        "priority": "Core"
+      },
+      {
+        "id": "4-26",
+        "name": "Multi-agent Handoffs",
+        "priority": "Core"
+      },
+      {
+        "id": "4-27",
+        "name": "Parallel Steps",
+        "priority": "Core"
+      },
+      {
+        "id": "4-28",
+        "name": "Skip the LLM When You Can",
+        "priority": "Core"
+      },
+      {
+        "id": "4-29",
+        "name": "Tool Call Validation",
+        "priority": "Core"
+      },
+      {
+        "id": "4-30",
+        "name": "MCP vs API vs Tool Call",
+        "priority": "Core"
+      },
+      {
+        "id": "4-31",
+        "name": "Agent Skills",
+        "priority": "Core"
+      },
+      {
+        "id": "4-32",
+        "name": "OpenAI Agents SDK",
+        "priority": "Core"
+      },
+      {
+        "id": "4-33",
+        "name": "A2A Protocol",
+        "priority": "Next"
+      },
+      {
+        "id": "4-34",
+        "name": "Harness Engineering",
+        "priority": "Core"
+      },
+      {
+        "id": "4-35",
+        "name": "Memory Consolidation",
+        "priority": "Next"
+      },
+      {
+        "id": "4-36",
+        "name": "Async Memory Writes",
+        "priority": "Core"
+      },
+      {
+        "id": "4-37",
+        "name": "Explicit Memory (\"Remember This\")",
+        "priority": "Core"
+      },
+      {
+        "id": "4-38",
+        "name": "Time-aware Memory",
+        "priority": "Core"
+      },
+      {
+        "id": "4-39",
+        "name": "Conversation History Search",
+        "priority": "Core"
+      },
+      {
+        "id": "4-40",
+        "name": "Memory Cold Start",
+        "priority": "Core"
+      },
+      {
+        "id": "4-41",
+        "name": "Validate Memory Before Saving",
+        "priority": "Core"
+      },
+      {
+        "id": "4-42",
+        "name": "Checkpoint Pruning",
+        "priority": "Core"
+      }
+    ],
+    "id": 4,
+    "week": 5
+  },
+  {
+    "name": "Backend",
+    "source": "PDF",
+    "count": 28,
+    "items": [
+      {
+        "id": "5-0",
+        "name": "REST APIs",
+        "priority": "Core"
+      },
+      {
+        "id": "5-1",
+        "name": "FastAPI",
+        "priority": "Core"
+      },
+      {
+        "id": "5-2",
+        "name": "HTTP and Status Codes",
+        "priority": "Core"
+      },
+      {
+        "id": "5-3",
+        "name": "Async and Await",
+        "priority": "Core"
+      },
+      {
+        "id": "5-4",
+        "name": "Streaming with SSE",
+        "priority": "Core"
+      },
+      {
+        "id": "5-5",
+        "name": "SQL",
+        "priority": "Core"
+      },
+      {
+        "id": "5-6",
+        "name": "Database Indexing",
+        "priority": "Core"
+      },
+      {
+        "id": "5-7",
+        "name": "Transactions and ACID",
+        "priority": "Core"
+      },
+      {
+        "id": "5-8",
+        "name": "ORM with SQLAlchemy",
+        "priority": "Core"
+      },
+      {
+        "id": "5-9",
+        "name": "Database Migrations with Alembic",
+        "priority": "Core"
+      },
+      {
+        "id": "5-10",
+        "name": "Caching with Redis",
+        "priority": "Core"
+      },
+      {
+        "id": "5-11",
+        "name": "Authentication with JWT",
+        "priority": "Core"
+      },
+      {
+        "id": "5-12",
+        "name": "Input Validation with Pydantic",
+        "priority": "Core"
+      },
+      {
+        "id": "5-13",
+        "name": "Rate Limiting",
+        "priority": "Core"
+      },
+      {
+        "id": "5-14",
+        "name": "Idempotency Keys",
+        "priority": "Core"
+      },
+      {
+        "id": "5-15",
+        "name": "Retries with Backoff",
+        "priority": "Core"
+      },
+      {
+        "id": "5-16",
+        "name": "Background Jobs",
+        "priority": "Core"
+      },
+      {
+        "id": "5-17",
+        "name": "Webhooks",
+        "priority": "Core"
+      },
+      {
+        "id": "5-18",
+        "name": "Logging and Monitoring",
+        "priority": "Core"
+      },
+      {
+        "id": "5-19",
+        "name": "Error Tracking",
+        "priority": "Core"
+      },
+      {
+        "id": "5-20",
+        "name": "OAuth 2.0",
+        "priority": "Core"
+      },
+      {
+        "id": "5-21",
+        "name": "REST API Design",
+        "priority": "Core"
+      },
+      {
+        "id": "5-22",
+        "name": "Layered Architecture",
+        "priority": "Core"
+      },
+      {
+        "id": "5-23",
+        "name": "SQL vs NoSQL",
+        "priority": "Core"
+      },
+      {
+        "id": "5-24",
+        "name": "Pagination",
+        "priority": "Core"
+      },
+      {
+        "id": "5-25",
+        "name": "File Uploads to S3",
+        "priority": "Core"
+      },
+      {
+        "id": "5-26",
+        "name": "WebSockets",
+        "priority": "Core"
+      },
+      {
+        "id": "5-27",
+        "name": "Message Queues",
+        "priority": "Core"
+      }
+    ],
+    "id": 5,
+    "week": 2
+  },
+  {
+    "name": "Evals",
+    "source": "PDF",
+    "count": 33,
+    "items": [
+      {
+        "id": "6-0",
+        "name": "Golden Datasets",
+        "priority": "Core"
+      },
+      {
+        "id": "6-1",
+        "name": "Error Analysis",
+        "priority": "Core"
+      },
+      {
+        "id": "6-2",
+        "name": "Failure Handling",
+        "priority": "Core"
+      },
+      {
+        "id": "6-3",
+        "name": "LLM as a Judge",
+        "priority": "Core"
+      },
+      {
+        "id": "6-4",
+        "name": "Synthetic Test Data",
+        "priority": "Core"
+      },
+      {
+        "id": "6-5",
+        "name": "Regression Evals in CI",
+        "priority": "Core"
+      },
+      {
+        "id": "6-6",
+        "name": "Multi-turn Evals",
+        "priority": "Core"
+      },
+      {
+        "id": "6-7",
+        "name": "Multi-session Evals",
+        "priority": "Core"
+      },
+      {
+        "id": "6-8",
+        "name": "Faithfulness",
+        "priority": "Core"
+      },
+      {
+        "id": "6-9",
+        "name": "Hallucination Detection",
+        "priority": "Core"
+      },
+      {
+        "id": "6-10",
+        "name": "A/B Testing Prompts",
+        "priority": "Core"
+      },
+      {
+        "id": "6-11",
+        "name": "A/B Testing Models",
+        "priority": "Core"
+      },
+      {
+        "id": "6-12",
+        "name": "Tracing",
+        "priority": "Core"
+      },
+      {
+        "id": "6-13",
+        "name": "Langfuse",
+        "priority": "Core"
+      },
+      {
+        "id": "6-14",
+        "name": "Opik",
+        "priority": "Core"
+      },
+      {
+        "id": "6-15",
+        "name": "Cost per Request",
+        "priority": "Core"
+      },
+      {
+        "id": "6-16",
+        "name": "P95 Latency",
+        "priority": "Core"
+      },
+      {
+        "id": "6-17",
+        "name": "Judge Calibration",
+        "priority": "Core"
+      },
+      {
+        "id": "6-18",
+        "name": "Repeat Runs for Flaky Results",
+        "priority": "Core"
+      },
+      {
+        "id": "6-19",
+        "name": "Pairwise Comparison",
+        "priority": "Core"
+      },
+      {
+        "id": "6-20",
+        "name": "Rubric Scoring",
+        "priority": "Core"
+      },
+      {
+        "id": "6-21",
+        "name": "Answer Relevance",
+        "priority": "Core"
+      },
+      {
+        "id": "6-22",
+        "name": "Context Precision",
+        "priority": "Core"
+      },
+      {
+        "id": "6-23",
+        "name": "Tool Call Accuracy",
+        "priority": "Core"
+      },
+      {
+        "id": "6-24",
+        "name": "Trajectory Evals",
+        "priority": "Core"
+      },
+      {
+        "id": "6-25",
+        "name": "Human Labeling",
+        "priority": "Core"
+      },
+      {
+        "id": "6-26",
+        "name": "Prompt Drift Checks",
+        "priority": "Core"
+      },
+      {
+        "id": "6-27",
+        "name": "OpenTelemetry for LLMs",
+        "priority": "Core"
+      },
+      {
+        "id": "6-28",
+        "name": "User Feedback Loops",
+        "priority": "Core"
+      },
+      {
+        "id": "6-29",
+        "name": "Interleaving",
+        "priority": "Explore"
+      },
+      {
+        "id": "6-30",
+        "name": "Multi-armed Bandits",
+        "priority": "Explore"
+      },
+      {
+        "id": "6-31",
+        "name": "Data Drift",
+        "priority": "Core"
+      },
+      {
+        "id": "6-32",
+        "name": "Model Drift",
+        "priority": "Core"
+      }
+    ],
+    "id": 6,
+    "week": 7
+  },
+  {
+    "name": "AI Security",
+    "source": "PDF",
+    "count": 24,
+    "items": [
+      {
+        "id": "7-0",
+        "name": "Prompt Injection",
+        "priority": "Core"
+      },
+      {
+        "id": "7-1",
+        "name": "Indirect Prompt Injection",
+        "priority": "Core"
+      },
+      {
+        "id": "7-2",
+        "name": "Jailbreaks",
+        "priority": "Core"
+      },
+      {
+        "id": "7-3",
+        "name": "Input Guardrails",
+        "priority": "Core"
+      },
+      {
+        "id": "7-4",
+        "name": "Output Validation",
+        "priority": "Core"
+      },
+      {
+        "id": "7-5",
+        "name": "Content Moderation",
+        "priority": "Core"
+      },
+      {
+        "id": "7-6",
+        "name": "PII Redaction",
+        "priority": "Core"
+      },
+      {
+        "id": "7-7",
+        "name": "Data Leakage",
+        "priority": "Core"
+      },
+      {
+        "id": "7-8",
+        "name": "Data Privacy",
+        "priority": "Core"
+      },
+      {
+        "id": "7-9",
+        "name": "Least-privilege Tools",
+        "priority": "Core"
+      },
+      {
+        "id": "7-10",
+        "name": "Authorization for Agents",
+        "priority": "Core"
+      },
+      {
+        "id": "7-11",
+        "name": "Human Approval for Actions",
+        "priority": "Core"
+      },
+      {
+        "id": "7-12",
+        "name": "Access Control in RAG",
+        "priority": "Core"
+      },
+      {
+        "id": "7-13",
+        "name": "Secrets Management",
+        "priority": "Core"
+      },
+      {
+        "id": "7-14",
+        "name": "Audit Logging",
+        "priority": "Core"
+      },
+      {
+        "id": "7-15",
+        "name": "OWASP Top 10 for LLMs",
+        "priority": "Core"
+      },
+      {
+        "id": "7-16",
+        "name": "Fail-open vs Fail-closed",
+        "priority": "Core"
+      },
+      {
+        "id": "7-17",
+        "name": "Memory Poisoning",
+        "priority": "Core"
+      },
+      {
+        "id": "7-18",
+        "name": "Never Trust Client-sent History",
+        "priority": "Core"
+      },
+      {
+        "id": "7-19",
+        "name": "API Key Rotation",
+        "priority": "Core"
+      },
+      {
+        "id": "7-20",
+        "name": "Tool Sandboxing",
+        "priority": "Core"
+      },
+      {
+        "id": "7-21",
+        "name": "Data Poisoning",
+        "priority": "Core"
+      },
+      {
+        "id": "7-22",
+        "name": "MCP Server Trust",
+        "priority": "Core"
+      },
+      {
+        "id": "7-23",
+        "name": "Red Teaming",
+        "priority": "Core"
+      }
+    ],
+    "id": 7,
+    "week": 9
+  },
+  {
+    "name": "Deployment",
+    "source": "PDF",
+    "count": 27,
+    "items": [
+      {
+        "id": "8-0",
+        "name": "Docker",
+        "priority": "Core"
+      },
+      {
+        "id": "8-1",
+        "name": "Docker Compose",
+        "priority": "Core"
+      },
+      {
+        "id": "8-2",
+        "name": "CI/CD Pipelines",
+        "priority": "Core"
+      },
+      {
+        "id": "8-3",
+        "name": "GitHub Actions",
+        "priority": "Core"
+      },
+      {
+        "id": "8-4",
+        "name": "Eval Gates in CI",
+        "priority": "Core"
+      },
+      {
+        "id": "8-5",
+        "name": "Environment Configs",
+        "priority": "Core"
+      },
+      {
+        "id": "8-6",
+        "name": "Cloud Deployment (AWS / GCP / Azure)",
+        "priority": "Core"
+      },
+      {
+        "id": "8-7",
+        "name": "Serverless Functions",
+        "priority": "Core"
+      },
+      {
+        "id": "8-8",
+        "name": "Infrastructure as Code",
+        "priority": "Core"
+      },
+      {
+        "id": "8-9",
+        "name": "Health Checks",
+        "priority": "Core"
+      },
+      {
+        "id": "8-10",
+        "name": "Alerts and Dashboards",
+        "priority": "Core"
+      },
+      {
+        "id": "8-11",
+        "name": "Prompt Versioning",
+        "priority": "Core"
+      },
+      {
+        "id": "8-12",
+        "name": "Rollbacks",
+        "priority": "Core"
+      },
+      {
+        "id": "8-13",
+        "name": "Canary Releases",
+        "priority": "Core"
+      },
+      {
+        "id": "8-14",
+        "name": "Blue/Green Deployments",
+        "priority": "Core"
+      },
+      {
+        "id": "8-15",
+        "name": "Rolling Deployments",
+        "priority": "Core"
+      },
+      {
+        "id": "8-16",
+        "name": "Kubernetes Basics",
+        "priority": "Next"
+      },
+      {
+        "id": "8-17",
+        "name": "Autoscaling",
+        "priority": "Core"
+      },
+      {
+        "id": "8-18",
+        "name": "GPU Instances",
+        "priority": "Core"
+      },
+      {
+        "id": "8-19",
+        "name": "Ollama for Local Models",
+        "priority": "Core"
+      },
+      {
+        "id": "8-20",
+        "name": "Feature Flags",
+        "priority": "Core"
+      },
+      {
+        "id": "8-21",
+        "name": "Model Versioning",
+        "priority": "Core"
+      },
+      {
+        "id": "8-22",
+        "name": "Model Registry",
+        "priority": "Core"
+      },
+      {
+        "id": "8-23",
+        "name": "Experiment Tracking with MLflow",
+        "priority": "Core"
+      },
+      {
+        "id": "8-24",
+        "name": "Pipeline Orchestration with Airflow",
+        "priority": "Core"
+      },
+      {
+        "id": "8-25",
+        "name": "Container Image Scanning",
+        "priority": "Core"
+      },
+      {
+        "id": "8-26",
+        "name": "Dependency Scanning",
+        "priority": "Core"
+      }
+    ],
+    "id": 8,
+    "week": 9
+  },
+  {
+    "name": "Machine learning fundamentals",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "9-0",
+        "name": "Supervised learning",
+        "priority": "Core"
+      },
+      {
+        "id": "9-1",
+        "name": "Unsupervised learning",
+        "priority": "Core"
+      },
+      {
+        "id": "9-2",
+        "name": "Classification",
+        "priority": "Core"
+      },
+      {
+        "id": "9-3",
+        "name": "Regression",
+        "priority": "Core"
+      },
+      {
+        "id": "9-4",
+        "name": "Clustering",
+        "priority": "Core"
+      },
+      {
+        "id": "9-5",
+        "name": "Overfitting and underfitting",
+        "priority": "Core"
+      },
+      {
+        "id": "9-6",
+        "name": "Train validation test splits",
+        "priority": "Core"
+      },
+      {
+        "id": "9-7",
+        "name": "Feature engineering",
+        "priority": "Core"
+      },
+      {
+        "id": "9-8",
+        "name": "Precision recall and F1",
+        "priority": "Core"
+      },
+      {
+        "id": "9-9",
+        "name": "Data leakage",
+        "priority": "Core"
+      },
+      {
+        "id": "9-10",
+        "name": "Probability and statistics",
+        "priority": "Core"
+      },
+      {
+        "id": "9-11",
+        "name": "Loss functions",
+        "priority": "Core"
+      },
+      {
+        "id": "9-12",
+        "name": "Gradient descent",
+        "priority": "Core"
+      }
+    ],
+    "id": 9,
+    "week": 1
+  },
+  {
+    "name": "Deep learning and model training",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "10-0",
+        "name": "Neural networks",
+        "priority": "Core"
+      },
+      {
+        "id": "10-1",
+        "name": "Backpropagation",
+        "priority": "Core"
+      },
+      {
+        "id": "10-2",
+        "name": "PyTorch",
+        "priority": "Core"
+      },
+      {
+        "id": "10-3",
+        "name": "Hugging Face Transformers",
+        "priority": "Core"
+      },
+      {
+        "id": "10-4",
+        "name": "Transfer learning",
+        "priority": "Core"
+      },
+      {
+        "id": "10-5",
+        "name": "Supervised fine-tuning (SFT)",
+        "priority": "Core"
+      },
+      {
+        "id": "10-6",
+        "name": "PEFT",
+        "priority": "Core"
+      },
+      {
+        "id": "10-7",
+        "name": "RLHF",
+        "priority": "Next"
+      },
+      {
+        "id": "10-8",
+        "name": "DPO",
+        "priority": "Next"
+      },
+      {
+        "id": "10-9",
+        "name": "Catastrophic forgetting",
+        "priority": "Core"
+      },
+      {
+        "id": "10-10",
+        "name": "Fine-tuning dataset preparation",
+        "priority": "Core"
+      }
+    ],
+    "id": 10,
+    "week": 2
+  },
+  {
+    "name": "Intelligent document processing",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "11-0",
+        "name": "OCR and layout analysis",
+        "priority": "Core"
+      },
+      {
+        "id": "11-1",
+        "name": "Vision language models",
+        "priority": "Core"
+      },
+      {
+        "id": "11-2",
+        "name": "Table extraction",
+        "priority": "Core"
+      },
+      {
+        "id": "11-3",
+        "name": "Bounding boxes",
+        "priority": "Core"
+      },
+      {
+        "id": "11-4",
+        "name": "Coordinate mapping",
+        "priority": "Core"
+      },
+      {
+        "id": "11-5",
+        "name": "Schema-based extraction",
+        "priority": "Core"
+      },
+      {
+        "id": "11-6",
+        "name": "Confidence calibration",
+        "priority": "Core"
+      },
+      {
+        "id": "11-7",
+        "name": "Entity resolution",
+        "priority": "Core"
+      },
+      {
+        "id": "11-8",
+        "name": "Financial validation rules",
+        "priority": "Core"
+      },
+      {
+        "id": "11-9",
+        "name": "Human correction workflows",
+        "priority": "Core"
+      },
+      {
+        "id": "11-10",
+        "name": "Document classification",
+        "priority": "Core"
+      },
+      {
+        "id": "11-11",
+        "name": "Data lineage",
+        "priority": "Core"
+      }
+    ],
+    "id": 11,
+    "week": 3
+  },
+  {
+    "name": "Continuous AI improvement",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "12-0",
+        "name": "Correction-based retrieval",
+        "priority": "Core"
+      },
+      {
+        "id": "12-1",
+        "name": "Dynamic few-shot prompting",
+        "priority": "Core"
+      },
+      {
+        "id": "12-2",
+        "name": "Active learning",
+        "priority": "Core"
+      },
+      {
+        "id": "12-3",
+        "name": "Feedback validation",
+        "priority": "Core"
+      },
+      {
+        "id": "12-4",
+        "name": "Dataset versioning",
+        "priority": "Core"
+      },
+      {
+        "id": "12-5",
+        "name": "Error clustering",
+        "priority": "Core"
+      },
+      {
+        "id": "12-6",
+        "name": "Automated prompt optimization",
+        "priority": "Core"
+      },
+      {
+        "id": "12-7",
+        "name": "Evaluation-driven development",
+        "priority": "Core"
+      }
+    ],
+    "id": 12,
+    "week": 7
+  },
+  {
+    "name": "Enterprise AI architecture",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "13-0",
+        "name": "Event-driven architecture",
+        "priority": "Core"
+      },
+      {
+        "id": "13-1",
+        "name": "Microservices",
+        "priority": "Core"
+      },
+      {
+        "id": "13-2",
+        "name": "Modular monolith",
+        "priority": "Core"
+      },
+      {
+        "id": "13-3",
+        "name": "Eventual consistency",
+        "priority": "Core"
+      },
+      {
+        "id": "13-4",
+        "name": "Distributed locks",
+        "priority": "Core"
+      },
+      {
+        "id": "13-5",
+        "name": "Temporal and Durable Functions",
+        "priority": "Core"
+      },
+      {
+        "id": "13-6",
+        "name": "Kafka and Azure Service Bus",
+        "priority": "Core"
+      },
+      {
+        "id": "13-7",
+        "name": "Dead-letter queues",
+        "priority": "Core"
+      },
+      {
+        "id": "13-8",
+        "name": "Disaster recovery",
+        "priority": "Core"
+      },
+      {
+        "id": "13-9",
+        "name": "C4 diagrams",
+        "priority": "Core"
+      },
+      {
+        "id": "13-10",
+        "name": "Architecture decision records",
+        "priority": "Core"
+      },
+      {
+        "id": "13-11",
+        "name": "Load testing",
+        "priority": "Core"
+      },
+      {
+        "id": "13-12",
+        "name": "Capacity planning",
+        "priority": "Core"
+      },
+      {
+        "id": "13-13",
+        "name": "ROI and SLA/SLO",
+        "priority": "Core"
+      },
+      {
+        "id": "13-14",
+        "name": "Cost per document",
+        "priority": "Core"
+      }
+    ],
+    "id": 13,
+    "week": 11
+  },
+  {
+    "name": "Azure AI ecosystem",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "14-0",
+        "name": "Azure AI Foundry",
+        "priority": "Core"
+      },
+      {
+        "id": "14-1",
+        "name": "Azure OpenAI",
+        "priority": "Core"
+      },
+      {
+        "id": "14-2",
+        "name": "Azure AI Document Intelligence",
+        "priority": "Core"
+      },
+      {
+        "id": "14-3",
+        "name": "Azure AI Search",
+        "priority": "Core"
+      },
+      {
+        "id": "14-4",
+        "name": "Azure Key Vault",
+        "priority": "Core"
+      },
+      {
+        "id": "14-5",
+        "name": "Azure Blob Storage",
+        "priority": "Core"
+      },
+      {
+        "id": "14-6",
+        "name": "Azure Service Bus",
+        "priority": "Core"
+      },
+      {
+        "id": "14-7",
+        "name": "Azure Functions",
+        "priority": "Core"
+      },
+      {
+        "id": "14-8",
+        "name": "Azure Container Apps",
+        "priority": "Core"
+      },
+      {
+        "id": "14-9",
+        "name": "Microsoft Entra ID",
+        "priority": "Core"
+      },
+      {
+        "id": "14-10",
+        "name": "Managed Identity",
+        "priority": "Core"
+      },
+      {
+        "id": "14-11",
+        "name": "Azure Monitor",
+        "priority": "Core"
+      },
+      {
+        "id": "14-12",
+        "name": "Azure Kubernetes Service",
+        "priority": "Next"
+      },
+      {
+        "id": "14-13",
+        "name": "Terraform and Bicep",
+        "priority": "Core"
+      }
+    ],
+    "id": 14,
+    "week": 9
+  },
+  {
+    "name": "Multimodal and edge AI",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "15-0",
+        "name": "Speech-to-text",
+        "priority": "Core"
+      },
+      {
+        "id": "15-1",
+        "name": "Text-to-speech",
+        "priority": "Core"
+      },
+      {
+        "id": "15-2",
+        "name": "Voice activity detection",
+        "priority": "Core"
+      },
+      {
+        "id": "15-3",
+        "name": "Wake-word detection",
+        "priority": "Core"
+      },
+      {
+        "id": "15-4",
+        "name": "Vision-language models",
+        "priority": "Core"
+      },
+      {
+        "id": "15-5",
+        "name": "Real-time audio processing",
+        "priority": "Core"
+      },
+      {
+        "id": "15-6",
+        "name": "ONNX Runtime",
+        "priority": "Core"
+      },
+      {
+        "id": "15-7",
+        "name": "GGUF",
+        "priority": "Core"
+      },
+      {
+        "id": "15-8",
+        "name": "llama.cpp",
+        "priority": "Core"
+      },
+      {
+        "id": "15-9",
+        "name": "Edge inference",
+        "priority": "Core"
+      },
+      {
+        "id": "15-10",
+        "name": "Mobile model optimization",
+        "priority": "Core"
+      },
+      {
+        "id": "15-11",
+        "name": "CPU GPU NPU acceleration",
+        "priority": "Core"
+      }
+    ],
+    "id": 15,
+    "week": 11
+  },
+  {
+    "name": "AI governance",
+    "source": "Extended",
+    "items": [
+      {
+        "id": "16-0",
+        "name": "Responsible AI principles",
+        "priority": "Core"
+      },
+      {
+        "id": "16-1",
+        "name": "AI risk assessment",
+        "priority": "Core"
+      },
+      {
+        "id": "16-2",
+        "name": "Data retention policies",
+        "priority": "Core"
+      },
+      {
+        "id": "16-3",
+        "name": "Model licensing",
+        "priority": "Core"
+      },
+      {
+        "id": "16-4",
+        "name": "Explainability",
+        "priority": "Core"
+      },
+      {
+        "id": "16-5",
+        "name": "Model cards",
+        "priority": "Core"
+      },
+      {
+        "id": "16-6",
+        "name": "AI compliance",
+        "priority": "Core"
+      },
+      {
+        "id": "16-7",
+        "name": "Approval workflows",
+        "priority": "Core"
+      },
+      {
+        "id": "16-8",
+        "name": "Enterprise AI governance",
+        "priority": "Core"
+      }
+    ],
+    "id": 16,
+    "week": 12
+  }
+]
